@@ -1,0 +1,129 @@
+/* Estiliza o corpo inteiro da página */
+body {
+
+    /* Cor de fundo */
+    background-color: #0b1026;
+
+    /* Cor dos textos */
+    color: white;
+
+    /* Tipo da fonte */
+    font-family: Arial, sans-serif;
+
+    /* Centraliza os textos */
+    text-align: center;
+
+    /* Remove a margem padrão */
+    margin: 0;
+}
+
+
+/* Estiliza o cabeçalho */
+header {
+
+    /* Cor de fundo do cabeçalho */
+    background-color: #151b3d;
+
+    /* Espaçamento interno */
+    padding: 30px;
+}
+
+
+/* Estiliza o título principal */
+h1 {
+
+    /* Tamanho da fonte */
+    font-size: 40px;
+}
+
+
+/* Estiliza os subtítulos */
+h2 {
+
+    /* Cor dos subtítulos */
+    color: #d6d9ff;
+}
+
+
+/* Estiliza o conteúdo principal */
+main {
+
+    /* Define a largura */
+    width: 80%;
+
+    /* Limita a largura máxima */
+    max-width: 700px;
+
+    /* Centraliza o conteúdo */
+    margin: 30px auto;
+}
+
+
+/* Estiliza a imagem */
+img {
+
+    /* Define o tamanho da imagem */
+    width: 300px;
+
+    /* Deixa a imagem redonda */
+    border-radius: 50%;
+}
+
+
+/* Estiliza os parágrafos */
+p {
+
+    /* Tamanho do texto */
+    font-size: 18px;
+
+    /* Espaçamento entre as linhas */
+    line-height: 1.6;
+}
+
+
+/* Estiliza a lista */
+ul {
+
+    /* Alinha o texto da lista à esquerda */
+    text-align: left;
+
+    /* Mantém a lista centralizada */
+    display: inline-block;
+}
+
+
+/* Estiliza o botão */
+button {
+
+    /* Cor de fundo */
+    background-color: #f1c40f;
+
+    /* Remove a borda */
+    border: none;
+
+    /* Espaçamento interno */
+    padding: 15px 25px;
+
+    /* Arredonda os cantos */
+    border-radius: 10px;
+
+    /* Tamanho do texto */
+    font-size: 16px;
+
+    /* Muda o cursor para uma mão */
+    cursor: pointer;
+}
+
+
+/* Estiliza o rodapé */
+footer {
+
+    /* Cor de fundo */
+    background-color: #151b3d;
+
+    /* Espaçamento interno */
+    padding: 15px;
+
+    /* Espaçamento externo superior */
+    margin-top: 40px;
+}
